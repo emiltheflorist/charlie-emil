@@ -26,22 +26,22 @@ const photos = [
         memory: "Another memory added to our little story. ♡"
     },
     {
-        src: "image/fev/26.jpg",
+        src: "/charlie-emil/image/fev/26.jpg",
         date: "2026-02-26",
         memory: "Another memory added to our little story. ♡"
     },
     {
-        src: "image/fev/26(2).jpg",
+        src: "/charlie-emil/image/fev/26(2).jpg",
         date: "2026-02-26",
         memory: "Another memory added to our little story. ♡"
     },
     {
-        src: "image/fev/26(3).jpg",
+        src: "/charlie-emil/image/fev/26(3).jpg",
         date: "2026-02-26",
         memory: "Another memory added to our little story. ♡"
     },
     {
-        src: "image/mars/2.jpg",
+        src: "/charlie-emil/image/mars/2.jpg",
         date: "2026-03-02",
         memory: "Another memory added to our little story. ♡"
     },
@@ -96,7 +96,7 @@ const photos = [
         memory: "Another memory added to our little story. ♡"
      },
     {
-        src: "image/avr/16.jpg",
+        src: "/charlie-emil/image/avr/16.jpg",
         date: "2026-04-16",
         memory: "Another memory added to our little story. ♡"
     }
